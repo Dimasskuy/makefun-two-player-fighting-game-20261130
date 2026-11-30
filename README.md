@@ -1,5 +1,12 @@
 # Duel Senja — KALA vs BAYU
 
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/Dimasskuy/makefun-two-player-fighting-game-20261130/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/Dimasskuy/makefun-two-player-fighting-game-20261130/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+
+A make.fun entry for [`best-two-player-fighting-game-20261129-1200`](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200):
+an original two-player fighting game that plays offline in a desktop browser.
+
 Game fighting 2 pemain di satu keyboard, dimainkan offline di desktop Chrome.
 Dua pendekar bertarung di dermaga pelabuhan saat senja: KALA, ember pelabuhan,
 melawan BAYU, angin selat. Best-of-3 ronde, 60 detik per ronde.
@@ -71,7 +78,7 @@ serve.ts            server statis untuk play-test lokal
 vendor/
   makefun-game.ts   library make.fun (salinan kit, tanpa diubah)
 shots.json          daftar 4 shot + query-nya
-screenshots/        4 screenshot game (cover: 1-title.png)
+screenshots/        4 screenshot game (cover: 1-title.jpg)
 ```
 
 ## Screenshot
